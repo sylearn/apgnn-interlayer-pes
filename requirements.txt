@@ -1,0 +1,43 @@
+# 基本依赖
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+# 数据处理
+requests
+
+# 拟合相关
+scikit-learn
+
+# 环境管理
+python-dotenv
+
+# 材料科学
+pymatgen
+
+# 并行计算
+# futures包不需要，Python 3已内置concurrent.futures
+
+# 进度条
+tqdm
+
+# 粒子群优化
+pyswarms
+
+# 超参数优化
+optuna
+
+# 图神经网络 - Mac版本(支持MPS加速)
+# 首先安装PyTorch
+torch==2.6.0
+
+# 安装PyG (在安装下面的包之前先安装torch和torch-geometric)
+torch-geometric==2.6.1
+
+# 以下包需要在PyTorch安装后单独安装，不要在此文件中包含
+# torch-scatter
+# torch-sparse 
+# torch-cluster
+# 没有torch-geometric-spline-layers包，要使用torch-spline-conv代替
+# uv pip install torch-scatter torch-sparse torch-cluster torch-spline-conv --find-links https://data.pyg.org/whl/torch-2.6.0+cpu.html --no-build-isolation

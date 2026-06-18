@@ -32,7 +32,7 @@ Main dependencies include PyTorch, PyTorch Geometric, ASE, and pymatgen (see `re
 
 ## Data
 
-- Bilayer structures are derived from the publicly available [2DMatPedia](http://www.2dmatpedia.org) database. A snapshot used for material filtering is provided at `01_filter_material/utils/db.json`.
+- Bilayer structures are derived from the publicly available [2DMatPedia](http://www.2dmatpedia.org) database (CC BY 4.0; please cite Zhou et al., *Sci. Data* **6**, 86 (2019)). A snapshot used for material filtering is provided at `01_filter_material/utils/db.json`.
 - Large intermediate datasets (graph tensors, grid energies, prediction data) are not included here due to their size. They can be regenerated with the scripts in `02_data_engineering/`, or are available from the corresponding authors upon reasonable request.
 
 ## Workflow
@@ -53,4 +53,6 @@ If you use this code, please cite the associated paper (full citation to be upda
 
 ## License
 
-Released for academic and research use. Please contact the authors regarding other uses.
+The source code in this repository is released under the MIT License (see `LICENSE`).
+
+The bundled structural snapshot `01_filter_material/utils/db.json` originates from the [2DMatPedia](http://www.2dmatpedia.org) database, which is distributed under CC BY 4.0; please cite Zhou et al., *Sci. Data* **6**, 86 (2019) when using it.

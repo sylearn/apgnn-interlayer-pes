@@ -19,7 +19,7 @@ DFT-APGNN 验证性能作图脚本 — SCI 发表级图表 (PDF 矢量图, 600 d
 
 用法：
   cd 项目根目录
-  python 07_vaild/plot_vaild_performance.py
+  python 07_valid/plot_valid_performance.py
 """
 
 import os
@@ -48,13 +48,13 @@ from scipy.optimize import curve_fit
 RANDOM_SEED = 42
 
 # ─── 数据路径 ─────────────────────────────────────────────────
-DFT_FILE = os.path.join('result', 'vaild',
+DFT_FILE = os.path.join('result', 'valid',
                         'interlayer_energy_grid_0.5_2_5_0.1.csv')
 
 APGNN_RUN_ID = '20260303_155328_9463cf99'
 APGNN_DIR = os.path.join('result', 'pred', APGNN_RUN_ID, 'results')
 
-SAVE_DIR = 'result/vaild/latex_figures'
+SAVE_DIR = 'result/valid/latex_figures'
 CSV_DIR  = os.path.join(SAVE_DIR, 'csv_data')
 
 SAVE_PNG = False

@@ -13,7 +13,7 @@ np.set_printoptions(suppress=True)
 # ========================= 参数配置区 =========================
 XY_ACCURACY = 0.5
 OUTPUT_DIR = "result/valid"
-MATERIAL_JSON = "07_vaild/material.json"
+MATERIAL_JSON = "07_valid/material.json"
 # ========================= 参数配置区 END =========================
 
 

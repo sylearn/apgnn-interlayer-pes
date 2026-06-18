@@ -24,7 +24,7 @@ from scipy.ndimage import gaussian_filter, zoom
 # ═══════════════════════════════════════════════════════════════
 #  配置
 # ═══════════════════════════════════════════════════════════════
-DFT_FILE = os.path.join('result', 'vaild',
+DFT_FILE = os.path.join('result', 'valid',
                         'interlayer_energy_grid_0.5_2_5_0.1.csv')
 
 INFO     = 'C_AA_0'     # DFT 数据 info 字段

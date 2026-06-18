@@ -19,8 +19,8 @@
 data/
 result/
 test/
-07_vaild/data/
-07_vaild/utils/db.json
+07_valid/data/
+07_valid/utils/db.json
 *.pt
 *.csv
 *.xlsx

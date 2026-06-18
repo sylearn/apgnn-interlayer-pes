@@ -18,7 +18,7 @@ The pipeline is organized as numbered stages:
 | `04_training/` | Pretrain the APGNN model |
 | `05_transfer/` | Transfer learning / fine-tuning on held-out materials |
 | `06_predict/` | Predict interlayer PESs |
-| `07_vaild/` | DFT vs GNN validation (e.g. MoS2) |
+| `07_valid/` | DFT vs GNN validation (e.g. MoS2) |
 | `08_toc/` | Generate the table-of-contents graphic |
 | `vasp_script/` | VASP input templates and job scripts |
 
@@ -45,7 +45,7 @@ Run the stages in order; each stage has its own `README.md` with details.
 4. `04_training`: pretrain the model
 5. `05_transfer`: fine-tune on held-out materials
 6. `06_predict`: predict PESs
-7. `07_vaild`: validate against DFT
+7. `07_valid`: validate against DFT
 
 ## Citation
 

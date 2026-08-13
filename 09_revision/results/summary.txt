@@ -1,0 +1,12 @@
+MoS2_AA_0: merged 1920 points over 30 dz slices
+  full-grid MAE = 6.74 meV/A^2 (9.94 meV/atom)
+MoS2_AA_180: merged 1920 points over 30 dz slices
+  full-grid MAE = 7.60 meV/A^2 (11.21 meV/atom)
+MoS2_AA_0 dz=3.0: corr DFT 24.10 vs GNN 16.72 meV/A^2, rel err 30.6%, slice MAE 2.75, 2-min split DFT 0.00 vs GNN 2.77
+MoS2_AA_0 dz=3.7: corr DFT 2.23 vs GNN 3.85 meV/A^2, rel err 72.3%, slice MAE 2.95, 2-min split DFT 0.00 vs GNN 0.27
+MoS2_AA_180 dz=3.0: corr DFT 20.90 vs GNN 18.04 meV/A^2, rel err 13.7%, slice MAE 1.59, 2-min split DFT 1.77 vs GNN 1.71
+MoS2_AA_180 dz=3.3: corr DFT 8.55 vs GNN 7.95 meV/A^2, rel err 7.0%, slice MAE 0.87, 2-min split DFT 1.09 vs GNN 0.90
+MoS2_AA_0 [origin registry (0.0,0.0)] Morse: d_eq DFT 3.766 A vs GNN 3.673 A (err -93 mA), E_min DFT -10.50 vs GNN -8.46, curvature rel err 29.5%, 1D curve MAE (dz>=2.5) 4.52 meV/A^2 = 6.67 meV/atom
+MoS2_AA_0 [optimal registry (1.5,0.9)] Morse: d_eq DFT 3.100 A vs GNN 3.105 A (err 5 mA), E_min DFT -16.54 vs GNN -11.18, curvature rel err 29.6%, 1D curve MAE (dz>=2.5) 3.49 meV/A^2 = 5.15 meV/atom
+MoS2_AA_180 [origin registry (0.0,0.0)] Morse: d_eq DFT 3.310 A vs GNN 3.260 A (err -49 mA), E_min DFT -14.17 vs GNN -12.80, curvature rel err 14.6%, 1D curve MAE (dz>=2.5) 1.29 meV/A^2 = 1.91 meV/atom
+MoS2_AA_180 [optimal registry (-1.0,2.6)] Morse: d_eq DFT 3.126 A vs GNN 3.087 A (err -39 mA), E_min DFT -16.53 vs GNN -14.88, curvature rel err 15.6%, 1D curve MAE (dz>=2.5) 1.18 meV/A^2 = 1.74 meV/atom

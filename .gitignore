@@ -44,3 +44,9 @@ GEMINI.md
 **/0403_MoS2.md
 **/data_statistics.txt
 python_script/
+
+# ===== 返修分析的小型数据文件 (SI S7/S8/S10 可复现, 共 ~1.6 MB) =====
+!09_revision/data/
+!09_revision/data/*.csv
+!09_revision/results/
+!09_revision/results/*.csv

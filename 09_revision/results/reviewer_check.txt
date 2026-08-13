@@ -1,0 +1,4 @@
+raw grid at dz=3.0, MoS2_AA_0:
+  DFT  min=-16.29  max=7.80  corr=24.10 meV/A^2
+  GNN  min=-13.46  max=3.26  corr=16.72 meV/A^2
+  corrugation underestimate = 30.6 %
